@@ -23,7 +23,7 @@ Incluye:
 
 Complete esta tabla antes de comenzar:
 
-| Integrante        | Usuario GitHub | Desafíos |
-|------------       |----------------|----------|
-|Diego Darwitg      |diegoDarwitg    | 1 y 3    |
-|Ivan Carreño       |Ivan-Carren0    | 2 y 4    |
+| Integrante    | Usuario GitHub | Desafíos |
+|---------------|----------------|----------|
+| Diego Darwitg | diegoDarwitg   | 1 y 3    |
+| Ivan Carreño  | Ivan-Carren0   | 2 y 4    |
